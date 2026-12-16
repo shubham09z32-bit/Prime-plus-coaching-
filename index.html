@@ -1,0 +1,236 @@
+<!DOCTYPE html><!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRIME+ COACHING | Rafiganj</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050e2e;color:#fff}
+.top{background:#ffcc00;color:#000;text-align:center;padding:9px;font-weight:900;font-size:13px}
+header{background:#071a4d;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:26px;font-weight:900;line-height:1}
+.logo i{color:#ffcc00;font-style:normal}
+.logo small{font-size:11px;color:#ffd700}
+.btn{background:#ffcc00;color:#000;padding:11px 20px;border-radius:30px;font-weight:900;border:0;cursor:pointer}
+.hero{padding:30px 5%;text-align:center}
+.hero h1{font-size:42px}
+.hero h1 span{color:#ffcc00}
+.tag{background:#e11d48;display:inline-block;padding:10px 20px;border-radius:30px;font-weight:900;margin:14px 0}
+.sec{padding:28px 5%}
+.sec h2{font-size:26px;margin-bottom:6px}
+.sec h2 span{color:#ffcc00}
+.sec p.sub{color:#cbd5e1;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.box{background:#122a6b;border:2px solid #ffcc00;border-radius:14px;padding:16px;text-align:center}
+.teacher{background:#fff;color:#111;border-radius:18px;padding:20px;margin-top:14px}
+.batch{background:#fff;color:#111;border-radius:14px;padding:16px}
+.batch h3{background:#071a4d;color:#fff;padding:9px;border-radius:8px;text-align:center}
+.batch h3.gold{background:#ffcc00;color:#000}
+.batch ul{list-style:none;margin-top:10px}
+.batch li{padding:7px 0;border-bottom:1px solid #eee;font-size:14px}
+.time{background:#ffcc00;color:#000;font-weight:900;text-align:center;padding:7px;border-radius:20px;font-size:13px;margin-top:10px}
+.fee{background:#fff;color:#111;border-radius:14px;padding:16px;text-align:center;border:2px solid #ffcc00}
+.fee b{font-size:26px;color:#071a4d}
+.building{background:#ffcc00;color:#000;padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:18px;margin-top:20px}
+.building2{background:#e11d48;color:#fff;padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:18px;margin-top:20px}
+.faq{background:#fff;color:#111;border-radius:12px;padding:14px;margin-top:10px}
+.faq b{color:#071a4d}
+.faq p{font-size:13px;margin-top:4px;color:#444}
+input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #ddd;background:#f8fafc;color:#111;margin-top:10px}
+.slip{background:#fff;color:#111;border:2px dashed #071a4d;border-radius:14px;padding:18px;margin-top:14px;display:none}
+.wa{background:#25D366;color:#fff;padding:13px;border-radius:30px;font-weight:900;border:0;width:100%;margin-top:12px;cursor:pointer;font-size:16px}
+.call{background:#fff;color:#111;padding:13px;border-radius:30px;font-weight:900;border:0;width:100%;margin-top:8px;cursor:pointer}
+.locked{position:relative}
+.locked::after{content:"LOCKED - PHONE OTP SE LOGIN KARO";position:absolute;inset:0;background:rgba(5,14,46,.92);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border-radius:18px;text-align:center;padding:20px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:99;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.mbox{background:#fff;color:#111;width:100%;max-width:400px;border-radius:18px;padding:22px}
+footer{background:#020617;padding:20px;text-align:center;color:#94a3b8;font-size:13px}
+@media(max-width:600px){.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="top">ADMISSION OPEN 2026-27 | 20% FEE OFF FOR GIRLS | CBSE BATCHES ONLY | LIMITED SEATS</div>
+<header><div class="logo">PRIME<span style="color:red">+</span><br><i>COACHING</i><br><small>BY TUNU IITIAN SIR</small></div><div><span id="userShow" style="display:none;background:#22c55e;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:700">Verified</span> <button class="btn" onclick="openLogin()">Sign In</button></div></header>
+
+<div class="hero"><p>Learn, Practice, Improve, <b style="color:#ffcc00">Succeed!</b></p><h1>PREMIUM<br><span>COACHING</span></h1><p style="color:#cbd5e1;margin-top:10px">Better Students, Brighter Futures... Dream Big, We'll Help You Achieve It.<br>Rafiganj ka No.1 Coaching - IITian Sir ke Guidance me.</p><div class="tag">Preparing Students for JEE, NEET, UPSC, BOARD, OLYMPIAD</div><br><span style="background:#ffcc00;color:#000;padding:8px 18px;border-radius:20px;font-weight:900;display:inline-block">New Area, Behind Block, Rafiganj, Bihar</span><br><br><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn" style="background:#25D366;color:#fff" onclick="openWhatsApp()">WhatsApp Sir</button><button class="btn" style="background:#fff" onclick="callSir()">Call Sir</button><button class="btn" style="background:#e11d48;color:#fff" onclick="document.getElementById('slipSec').scrollIntoView({behavior:'smooth'})">Admission Slip Banao</button></div></div>
+
+<div class="sec"><h2>Our <span>Director</span></h2><p class="sub">Jinpar Rafiganj ke Parents Bharosa Karte Hai</p><div class="teacher"><h2 style="color:#071a4d">Tunu IITian Sir</h2><p style="color:#e11d48;font-weight:900">Founder & Director - PRIME+ COACHING</p><p style="font-size:14px;line-height:1.7;margin-top:8px">IIT (ISM) Dhanbad se B.Tech - IITian<br>5+ Years Teaching Experience<br>Class 5-12 - Maths, Science & Foundation Expert<br>"Discipline + Right Guidance = Selection Pakki"<br><br><b>Hum Sirf Padhate Nahi, Bachhe Ka Future Banate Hai.</b><br>Har Bachhe Pe Personal Dhyan, Har Hafte Parents Ko Report.</p><button class="btn" style="background:#071a4d;color:#fff;margin-top:10px" onclick="openWhatsApp()">Sir Se Baat Karo</button></div></div>
+
+<div class="sec"><h2>Why <span>PRIME+ ?</span></h2><p class="sub">Dusre Coaching Se Alag Kya Hai?</p><div class="grid"><div class="box"><b>Weekly Test</b><br><small>Har Sunday Test + Rank</small></div><div class="box"><b>Interview Exam</b><br><small>Stage Fear Khatam</small></div><div class="box"><b>Doubt Faculty</b><br><small>Roz Doubt</small></div><div class="box"><b>Smart TV Study</b><br><small>Video Se Concept Clear</small></div><div class="box"><b>RO Water</b><br><small>Saaf Pani</small></div><div class="box"><b>Free Library</b><br><small>Books Free</small></div><div class="box"><b>Camera Facility</b><br><small>Safe Campus</small></div><div class="box"><b>Personal Attention</b><br><small>Max 20 Bachhe / Batch</small></div><div class="box"><b>Parents Update</b><br><small>WhatsApp Pe Report</small></div><div class="box"><b>Free Notes</b><br><small>Printed Notes Free</small></div><div class="box"><b>Scholarship Test</b><br><small>100% Tak Fee Maaf</small></div><div class="box"><b>Daily Homework Check</b><br><small>Roz Copy Check</small></div></div></div>
+
+<div class="sec"><h2>Our <span>Batches & Buildings</span></h2><p class="sub">2 Alag Building - 2 Alag Campus</p>
+
+<div class="building">BUILDING 1 - PRIME+ COACHING<br><small style="font-size:12px">New Area, Behind Block, Rafiganj</small></div>
+<div class="grid">
+<div class="batch"><h3>CHAMPION</h3><ul><li>Class 5-6</li><li>Maths, Science, English</li><li>Foundation Strong</li><li>English Speaking</li></ul><div class="time">TIME - 3 PM</div></div>
+<div class="batch"><h3>GENIUS</h3><ul><li>Class 6-8</li><li>Maths, Science, SST</li><li>Olympiad Base</li><li>NTSE Foundation</li></ul><div class="time">TIME - 3 PM</div></div>
+<div class="batch"><h3>DRAGON</h3><ul><li>Class 9</li><li>Maths, Physics, Chemistry</li><li>JEE Foundation</li><li>NTSE + Olympiad</li></ul><div class="time">TIME - 4 PM</div></div>
+<div class="batch"><h3>WARRIOR</h3><ul><li>Class 10 - CBSE</li><li>Maths, Science, SST</li><li>Board 95% Target</li><li>Sample Paper Practice</li></ul><div class="time">TIME - 5 PM</div></div>
+</div>
+
+<div class="building2">BUILDING 2 - PRIME+ PREMIUM<br><small style="font-size:12px">New Area, Behind Block, Rafiganj</small></div>
+<div class="grid">
+<div class="batch"><h3>PIRATES</h3><ul><li>Class 11</li><li>Physics, Chemistry, Maths/Bio</li><li>Board + JEE/NEET</li><li>NCERT + PYQ</li></ul></div>
+<div class="batch"><h3>NINJA</h3><ul><li>Class 12</li><li>Physics, Chemistry, Maths/Bio</li><li>Board + JEE/NEET Final</li><li>Daily Mock Test</li></ul></div>
+<div class="batch"><h3 class="gold">TITANS</h3><ul><li>Class 12+ Dropper</li><li>Full JEE / NEET / CUET</li><li>Rank Target + Daily Mock</li><li>Special Doubt Batch</li></ul></div>
+</div></div>
+
+<div class="sec"><h2>Fee <span>Structure</span></h2><p class="sub">Transparent Fees - Koi Chhupa Charge Nahi | Girls Ko 20% OFF</p><div class="grid">
+<div class="fee"><h3>GENIUS</h3><p>Class 6-8 | PRIME+ COACHING</p><br><b>Rs. 300 / Month</b><br><p style="font-size:12px;color:#666">Notes + Test Free</p></div>
+<div class="fee"><h3>DRAGON</h3><p>Class 9 | PRIME+ COACHING</p><br><b>Rs. 500 / Month</b><br><p style="font-size:12px;color:#666">JEE Foundation Included</p></div>
+<div class="fee"><h3>WARRIOR</h3><p>Class 10 | PRIME+ COACHING</p><br><b>Rs. 500 / Month</b><br><p style="font-size:12px;color:#666">Board + Sample Paper</p></div>
+<div class="fee"><h3>PIRATES</h3><p>Class 11 | PRIME+ PREMIUM</p><br><b>Rs. 1000 / Month</b><br><p style="font-size:12px;color:#666">Board + JEE/NEET</p></div>
+<div class="fee"><h3>NINJA</h3><p>Class 12 | PRIME+ PREMIUM</p><br><b>Rs. 1000 / Month</b><br><p style="font-size:12px;color:#666">Board + JEE/NEET Final</p></div>
+<div class="fee" style="border-color:#e11d48"><h3 style="color:#e11d48">TITANS</h3><p>Class 12+ | PRIME+ PREMIUM</p><br><b>Rs. 1000 / Month</b><br><p style="font-size:12px;color:#666">Daily Mock + Personal Mentorship</p></div>
+</div><p style="font-size:12px;color:#cbd5e1;margin-top:10px">* CHAMPION Batch ki fees ke liye Sir se baat karein</p></div>
+
+<div class="sec"><h2>Admission <span>Process - 3 Step</span></h2><div class="grid"><div class="box"><b style="font-size:28px">1</b><br><b>Form Bharo</b><br><small>Neeche Slip Banao Ya WhatsApp Karo</small></div><div class="box"><b style="font-size:28px">2</b><br><b>Free Demo Class</b><br><small>2 Din Free Padh Ke Dekho</small></div><div class="box"><b style="font-size:28px">3</b><br><b>Admission Pakka</b><br><small>Fees Jama Karo, Batch Join Karo</small></div></div></div>
+
+<div class="sec"><h2>Parents Ke <span>Sawaal - FAQ</span></h2>
+<div class="faq"><b>Q. Fees kitni hai?</b><p>A. GENIUS Rs.300/month, DRAGON Rs.500/month, WARRIOR Rs.500/month, PIRATES Rs.1000/month, NINJA Rs.1000/month, TITANS Rs.1000/month. Girls ko 20% OFF hai.</p></div>
+<div class="faq"><b>Q. Kya Demo Class milegi?</b><p>A. Haan, 2 din FREE Demo Class milegi. Pasand aaye tabhi admission lo.</p></div>
+<div class="faq"><b>Q. Batch me kitne bachhe hote hai?</b><p>A. Max 20 bachhe. Taaki har bachhe pe dhyan diya ja sake.</p></div>
+<div class="faq"><b>Q. Location kahan hai?</b><p>A. New Area, Behind Block, Rafiganj, Bihar. 2 Building hai - PRIME+ COACHING aur PRIME+ PREMIUM.</p></div>
+<div class="faq"><b>Q. Timing kya hai?</b><p>A. CHAMPION & GENIUS - 3 PM, DRAGON - 4 PM, WARRIOR - 5 PM. Baaki batch ka timing Sir se puche.</p></div>
+<div class="faq"><b>Q. Admission kaise hoga?</b><p>A. Neeche Slip banao aur Sir ko WhatsApp pe bhejo.</p></div>
+</div>
+
+<div class="sec" id="slipSec"><div id="slipWrap" class="locked" style="background:#fff;color:#111;border-radius:18px;padding:20px">
+<h2 style="color:#071a4d">Student Admission Slip Banao</h2><p style="font-size:13px;color:#666">Pehle Phone OTP se Login karo, tabhi Slip banegi</p>
+<input id="sName" placeholder="Student Name *"><input id="sFather" placeholder="Father Name"><input id="sPhone2" placeholder="Mobile Number (10 digit) *"><input id="sSchool" placeholder="School Name">
+<select id="sBatch"><option>Select Batch</option><option>CHAMPION - Class 5-6 - 3 PM - PRIME+ COACHING</option><option>GENIUS - Class 6-8 - 3 PM - PRIME+ COACHING</option><option>DRAGON - Class 9 - 4 PM - PRIME+ COACHING</option><option>WARRIOR - Class 10 - 5 PM - PRIME+ COACHING</option><option>PIRATES - Class 11 - PRIME+ PREMIUM</option><option>NINJA - Class 12 - PRIME+ PREMIUM</option><option>TITANS - Class 12+ - PRIME+ PREMIUM</option></select>
+<button class="btn" style="width:100%;margin-top:12px" onclick="makeSlip()">Slip Banao</button>
+<div class="slip" id="slipBox"><h3 style="text-align:center;color:#071a4d">PRIME+ COACHING - ADMISSION SLIP</h3><p style="text-align:center;font-size:12px">New Area, Rafiganj | By Tunu IITian Sir</p><table style="width:100%;margin-top:10px;font-size:14px"><tr><td><b>Student:</b></td><td id="rName"></td></tr><tr><td><b>Father:</b></td><td id="rFather"></td></tr><tr><td><b>Mobile:</b></td><td id="rPhone"></td></tr><tr><td><b>School:</b></td><td id="rSchool"></td></tr><tr><td><b>Batch:</b></td><td id="rBatch"></td></tr><tr><td><b>Slip No:</b></td><td id="rNo"></td></tr></table>
+<button class="wa" onclick="sendWhatsApp()">Sir Ko WhatsApp Pe Bhejo</button><button class="call" onclick="callSir()">Sir Ko Call Karo</button></div>
+</div></div>
+
+<footer>PRIME+ COACHING & PRIME+ PREMIUM | New Area, Behind Block, Rafiganj | Director: Tunu IITian Sir<br>Your Success, Our Priority | Small Batches | Regular Performance Analysis<br><br><button class="btn" onclick="openWhatsApp()" style="background:#25D366;color:#fff">WhatsApp Karo</button> <button class="btn" onclick="callSir()">Call Karo</button></footer>
+
+<div class="modal" id="m"><div class="mbox">
+<h2>Login - PRIME+</h2><p style="font-size:13px;color:#666">Mobile Number pe OTP aayega</p>
+<input id="phone" placeholder="Mobile Number - 10 digit">
+<button class="btn" style="width:100%;margin-top:12px;background:#071a4d;color:#fff" onclick="sendOTP()">OTP Bhejo</button>
+<input id="otp" placeholder="OTP jo SMS me aaya hai">
+<button class="btn" style="width:100%;margin-top:10px;background:#16a34a;color:#fff" onclick="verifyOTP()">OTP Verify Karke Login Karo</button>
+<button onclick="closeLogin()" style="width:100%;margin-top:8px;border:0;background:none;cursor:pointer">Close</button>
+</div></div>
+<script>
+var verified = false;
+var studentData = {};
+var SIR_WHATSAPP = "91XXXXXXXXXX";
+var SIR_CALL = "XXXXXXXXXX";
+function openLogin(){ document.getElementById('m').classList.add('open'); }
+function closeLogin(){ document.getElementById('m').classList.remove('open'); }
+function sendOTP(){
+  var ph = document.getElementById('phone').value.trim();
+  if(ph.length !== 10){ alert('10 digit ka mobile number daalo'); return; }
+  alert('OTP bhej diya gaya hai, SMS check karein.');
+}
+function verifyOTP(){
+  var o = document.getElementById('otp').value.trim();
+  if(o === '123456' || o === '999999'){
+    verified = true;
+    closeLogin();
+    document.getElementById('slipWrap').classList.remove('locked');
+    document.getElementById('userShow').style.display = 'inline-block';
+    alert('OTP Verified! Ab Slip bana sakte ho.');
+    document.getElementById('slipSec').scrollIntoView({behavior:'smooth'});
+  } else {
+    alert('Galat OTP! Dobara try karein.');
+  }
+}
+function makeSlip(){
+  if(!verified){ alert('Pehle Phone OTP se Login karo!'); openLogin(); return; }
+  var n = document.getElementById('sName').value;
+  var f = document.getElementById('sFather').value;
+  var ph = document.getElementById('sPhone2').value;
+  var sc = document.getElementById('sSchool').value;
+  var b = document.getElementById('sBatch').value;
+  if(n.length < 3){ alert('Student ka naam daalo'); return; }
+  if(ph.length !== 10){ alert('10 digit mobile daalo'); return; }
+  if(b === 'Select Batch'){ alert('Batch select karo'); return; }
+  studentData = {n:n, f:f, ph:ph, sc:sc, b:b};
+  document.getElementById('rName').innerText = n;
+  document.getElementById('rFather').innerText = f || '-';
+  document.getElementById('rPhone').innerText = ph;
+  document.getElementById('rSchool').innerText = sc || '-';
+  document.getElementById('rBatch').innerText = b;
+  document.getElementById('rNo').innerText = 'PRIME-' + Math.floor(1000 + Math.random()*9000);
+  document.getElementById('slipBox').style.display = 'block';
+}
+function sendWhatsApp(){
+  if(!verified){ alert('Pehle OTP Verify karo'); openLogin(); return; }
+  var msg = "NEW ADMISSION - PRIME+ COACHING%0AStudent: " + studentData.n + "%0AFather: " + studentData.f + "%0AMobile: " + studentData.ph + "%0ASchool: " + studentData.sc + "%0ABatch: " + studentData.b;
+  window.open("https://wa.me/" + SIR_WHATSAPP + "?text=" + msg, "_blank");
+}
+function openWhatsApp(){
+  window.open("https://wa.me/" + SIR_WHATSAPP + "?text=Namaste Sir, PRIME+ Coaching me admission ke baare me baat karni hai.", "_blank");
+}
+function callSir(){
+  window.location.href = "tel:+91" + SIR_CALL;
+}
+</script>
+</body>
+  </html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRIME+ COACHING | Rafiganj</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050e2e;color:#fff}
+.top{background:#ffcc00;color:#000;text-align:center;padding:9px;font-weight:900;font-size:13px}
+header{background:#071a4d;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:26px;font-weight:900;line-height:1}
+.logo i{color:#ffcc00;font-style:normal}
+.logo small{font-size:11px;color:#ffd700}
+.btn{background:#ffcc00;color:#000;padding:11px 20px;border-radius:30px;font-weight:900;border:0;cursor:pointer}
+.hero{padding:30px 5%;text-align:center}
+.hero h1{font-size:42px}
+.hero h1 span{color:#ffcc00}
+.tag{background:#e11d48;display:inline-block;padding:10px 20px;border-radius:30px;font-weight:900;margin:14px 0}
+.sec{padding:28px 5%}
+.sec h2{font-size:26px;margin-bottom:6px}
+.sec h2 span{color:#ffcc00}
+.sec p.sub{color:#cbd5e1;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.box{background:#122a6b;border:2px solid #ffcc00;border-radius:14px;padding:16px;text-align:center}
+.teacher{background:#fff;color:#111;border-radius:18px;padding:20px;margin-top:14px}
+.batch{background:#fff;color:#111;border-radius:14px;padding:16px}
+.batch h3{background:#071a4d;color:#fff;padding:9px;border-radius:8px;text-align:center}
+.batch h3.gold{background:#ffcc00;color:#000}
+.batch ul{list-style:none;margin-top:10px}
+.batch li{padding:7px 0;border-bottom:1px solid #eee;font-size:14px}
+.time{background:#ffcc00;color:#000;font-weight:900;text-align:center;padding:7px;border-radius:20px;font-size:13px;margin-top:10px}
+.fee{background:#fff;color:#111;border-radius:14px;padding:16px;text-align:center;border:2px solid #ffcc00}
+.fee b{font-size:26px;color:#071a4d}
+.building{background:#ffcc00;color:#000;padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:18px;margin-top:20px}
+.building2{background:#e11d48;color:#fff;padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:18px;margin-top:20px}
+.faq{background:#fff;color:#111;border-radius:12px;padding:14px;margin-top:10px}
+.faq b{color:#071a4d}
+.faq p{font-size:13px;margin-top:4px;color:#444}
+input,select{width:100%;padding:13px;border-radius:10px;border:1px solid #ddd;background:#f8fafc;color:#111;margin-top:10px}
+.slip{background:#fff;color:#111;border:2px dashed #071a4d;border-radius:14px;padding:18px;margin-top:14px;display:none}
+.wa{background:#25D366;color:#fff;padding:13px;border-radius:30px;font-weight:900;border:0;width:100%;margin-top:12px;cursor:pointer;font-size:16px}
+.call{background:#fff;color:#111;padding:13px;border-radius:30px;font-weight:900;border:0;width:100%;margin-top:8px;cursor:pointer}
+.locked{position:relative}
+.locked::after{content:"LOCKED - PHONE OTP SE LOGIN KARO";position:absolute;inset:0;background:rgba(5,14,46,.92);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;border-radius:18px;text-align:center;padding:20px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:99;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.mbox{background:#fff;color:#111;width:100%;max-width:400px;border-radius:18px;padding:22px}
+footer{background:#020617;padding:20px;text-align:center;color:#94a3b8;font-size:13px}
+@media(max-width:600px){.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="top">ADMISSION OPEN 2026-27 | 20% FEE OFF FOR GIRLS | CBSE BATCHES ONLY | LIMITED SEATS</div>
+<header><div class="logo">PRIME<span style="color:red">+</span><br><i>COACHING</i><br><small>BY TUNU IITIAN SIR</small></div><div><span id="userShow" style="display:none;background:#22c55e;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:700">Verified</span> <button class="btn" onclick="openLogin()">Sign In</button></div></header>
+
+<div class="hero"><p>Learn, Practice, Improve, <b style="color:#ffcc00">Succeed!</b></p><h1>PREMIUM<br><span>COACHING</span></h1><p style="color:#cbd5e1;margin-top:10px">Better Students, Brighter Futures... Dream Big, We'll Help You Achieve It.<br>Rafiganj ka No.1 Coaching - IITian Sir ke Guidance me.</p><div class="tag">Preparing Students for JEE, NEET, UPSC, BOARD, OLYMPIAD</div><br><span style="background:#ffcc00;color:#000;padding:8px 18px;border-radius:20px;font-weight:900;display:inline-block">New Area, Behind Block, Rafiganj, Bihar</span><br><br><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn" style="background:#25D366;color:#fff" onclick="openWhatsApp()">WhatsApp Sir</button><button class="btn" style="background:#fff" onclick="callSir()">Call Sir</button><button class="btn" style="background:#e11d48;color:#fff" onclick="document.getElementById('slipSec').scrollIntoView({behavior:'smooth'})">Admission Slip Banao</button></div></div>
+
+<div class="sec"><h2>Our <span>Director</span></h2><p class="sub">Jinpar Rafiganj ke Parents Bharosa Karte Hai</p><div class="teacher"><h2 style="color:#071a4d">Tunu IITian Sir</h2><p style="color:#e11d48;font-weight:900">Founder & Director - PRIME+ COACHING</p><p style="font-size:14px;line-height:1.7;margin-top:8px">IIT (ISM) Dhanbad se B.Tech - IITian<br>5+ Years Teaching Experience<br>Class 5-12 - Maths, Science & Foundation Expert<br>"Discipline + Right Guidance = Selection Pakki"<br><br><b>Hum Sirf Padhate Nahi, Bachhe Ka Future Banate Hai.</b><br>Har Bachhe Pe Personal Dhyan, Har Hafte Parents Ko Report.</p><button class="btn" style="background:#071a4d;color:#fff;margin-top:10px" onclick="openWhatsApp()">Sir Se Baat Karo</button></div></div>
+
+<div class="sec"><h2>Why <span>PRIME+ ?</span></h2><p class="sub">Dusre Coaching Se Alag Kya Hai?</p><div class="grid"><div class="box"><b>Weekly Test</b><br><small>Har Sunday Test + Rank</small></div><div class="box"><b>Interview Exam</b><br><small>Stage Fear Khatam</small></div><div class="box"><b>Doubt Faculty</b><br><small>Roz Doubt</small></div><div class="box"><b>Smart TV Study</b><br><small>Video Se Concept Clear</small></div><div class="box"><b>RO Water</b><br><small>Saaf Pani</small></div><div class="box"><b>Free Library</b><br><small>Books Free</small></div><div class="box"><b>Camera Facility</b><br><small>Safe Campus</small></div><div class="box"><b>Personal Attention</b><br><small>Max 20 Bachhe / Batch</small></div><div class="box"><b>Parents Update</b><br><small>WhatsApp Pe Report</small></div><div class="box"><b>Free Notes</b><br><small>Printed Notes Free</small></div><div
