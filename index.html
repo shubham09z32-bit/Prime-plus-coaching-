@@ -126,7 +126,7 @@ function closeLogin(){ document.getElementById('m').classList.remove('open'); }
 function sendOTP(){
   var ph = document.getElementById('phone').value.trim();
   if(ph.length !== 10){ alert('10 digit ka mobile number daalo'); return; }
-  alert('OTP bhej diya gaya hai, SMS check karein. Demo OTP: 999999');
+  alert('OTP bhej diya gaya hai, SMS check karein.');
 }
 function verifyOTP(){
   var o = document.getElementById('otp').value.trim();
