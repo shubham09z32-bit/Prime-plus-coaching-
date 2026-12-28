@@ -39,6 +39,8 @@ input,select,textarea{width:100%;padding:12px;border:2px solid #e3d7ff;border-ra
 #summary{background:#fff3e0;padding:14px;border-radius:11px;font-weight:bold;color:#6a1b9a}
 .photobox{text-align:center;background:#f6f0ff;border:2px dashed #6a1b9a;border-radius:16px;padding:18px}
 #photoPreview{width:130px;height:160px;object-fit:cover;border:3px solid #ffb300;border-radius:12px;display:none;margin:0 auto 12px}
+.lockbox{background:#fff;border:3px solid #6a1b9a;border-radius:22px;padding:28px 22px;text-align:center;box-shadow:0 14px 34px #6a1b9a22}
+#otpMsg{font-weight:bold;margin-top:12px}
 .address{background:#fff;border:3px solid #ffb300;border-radius:24px;overflow:hidden}
 .map{width:100%;height:320px;border:0;display:block}
 .addr{padding:24px 20px;text-align:center}
@@ -126,7 +128,23 @@ footer{background:#160b2e;color:#fff;text-align:center;padding:24px;line-height:
 </section>
 
 <section id="admission">
-<form id="apply">
+
+<div class="lockbox" id="lockBox">
+<div style="font-size:52px">🔐</div>
+<h2>Sign In Karo</h2>
+<p>Admission form lock hai. Mobile number aur OTP dalo, tabhi form khulega.<br>OTP ke liye centre par sampark karo.</p>
+<label style="text-align:left">Mobile Number
+<input type="tel" id="loginMobile" maxlength="10" placeholder="10 number wala mobile">
+</label>
+<br>
+<label style="text-align:left">OTP
+<input type="password" id="otpInput" placeholder="OTP dalo">
+</label>
+<button type="button" onclick="verifyOtp()">Form Kholo</button>
+<p id="otpMsg"></p>
+</div>
+
+<form id="apply" style="display:none">
 <h2>Student Admission Form</h2>
 <p style="text-align:center">Prime+ Coaching</p>
 
@@ -200,6 +218,21 @@ var cs=document.getElementById("classSelect");
 var bs=document.getElementById("batchSelect");
 var sm=document.getElementById("summary");
 var photoData="";
+function verifyOtp(){
+var m=document.getElementById("loginMobile").value;
+var v=document.getElementById("otpInput").value.toLowerCase().replace(/\s+/g,"");
+var msg=document.getElementById("otpMsg");
+if(m.length!==10){msg.style.color="red";msg.textContent="Sahi 10 number wala mobile dalo";return;}
+var h=5381;
+for(var i=0;i<v.length;i++){h=((h*33)+v.charCodeAt(i))>>>0;}
+if(h===1969550301){
+document.getElementById("lockBox").style.display="none";
+document.getElementById("apply").style.display="grid";
+}else{
+msg.style.color="red";
+msg.textContent="OTP galat hai";
+}
+}
 document.getElementById("photoInput").onchange=function(){
 var file=this.files[0];
 if(!file)return;
