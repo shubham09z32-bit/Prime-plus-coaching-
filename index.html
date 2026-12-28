@@ -3,110 +3,50 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prime+ Coaching</title>
+<title>Prime+ Coaching | New Area, Rafiganj</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142846;background:#fff7e8}
-header,footer{background:linear-gradient(90deg,#142846,#6a1b9a);color:white;padding:18px 5%}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 'Segoe UI',system-ui,sans-serif;color:#1a1a2e;background:#f6f3ff}
+header,footer{background:linear-gradient(120deg,#0d1b3e,#3b1470 55%,#6a1b9a);color:white;padding:16px 5%}
 header,nav,.brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-header{justify-content:space-between;border-bottom:5px solid #ffb300}
-.logo{width:72px;height:72px;object-fit:contain;background:white;border-radius:14px}
-.logofallback{width:72px;height:72px;background:linear-gradient(135deg,#ffb300,#ff5722);color:white;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900}
-nav a{color:white;text-decoration:none;font-weight:700}
-main{max-width:1050px;margin:auto;padding:24px 16px}
-.hero{background:linear-gradient(135deg,#142846,#6a1b9a,#ff5722);color:white;padding:clamp(24px,5vw,56px);border-radius:24px;box-shadow:0 12px 30px #0003}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:12px 0}
-button,.btn{background:linear-gradient(90deg,#ffb300,#ff9800);color:#142846;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;margin:4px}
-section{margin:28px 0;scroll-margin-top:15px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
-.card,form,.panel{background:white;border-radius:18px;padding:20px;box-shadow:0 6px 18px #0002}
-.card{color:white}
+header{position:sticky;top:0;z-index:20;justify-content:space-between;border-bottom:3px solid #ffb300;box-shadow:0 10px 30px #0d1b3e33}
+.logo{width:68px;height:68px;object-fit:contain;background:white;border-radius:16px;box-shadow:0 6px 18px #0004}
+.logofallback{width:68px;height:68px;background:linear-gradient(135deg,#ffb300,#ff5722);color:white;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900}
+nav a{color:white;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px}
+nav a:hover{background:#ffffff22}
+main{max-width:1080px;margin:auto;padding:26px 16px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 10%,#ff980066,transparent 40%),radial-gradient(circle at 10% 90%,#e91e6355,transparent 40%),linear-gradient(135deg,#0d1b3e,#4a148c 60%,#7b1fa2);color:white;padding:clamp(36px,6vw,68px) clamp(22px,5vw,56px);border-radius:30px;box-shadow:0 24px 50px #3b147044;text-align:center}
+.hero::after{content:"P+";position:absolute;right:14px;bottom:-34px;font-size:150px;font-weight:900;color:#ffffff10}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.12;margin:14px 0;letter-spacing:-.5px}
+button,.btn{position:relative;z-index:1;background:linear-gradient(90deg,#ffb300,#ff9800);color:#142846;border:0;border-radius:999px;padding:14px 24px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;margin:5px;box-shadow:0 10px 24px #ff980055;transition:.25s}
+button:hover,.btn:hover{transform:translateY(-2px)}
+section{margin:34px 0;scroll-margin-top:115px}
+section>h2{font-size:32px;text-align:center;color:#142846;margin-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:20px}
+.card,form,.panel{background:white;border-radius:22px;padding:22px;box-shadow:0 10px 28px #3b147014}
+.card{color:white;transition:.25s;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;right:-28px;top:-28px;width:90px;height:90px;background:#ffffff22;border-radius:50%}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0003}
 .card:nth-child(1){background:linear-gradient(135deg,#ff9800,#ff5722)}
-.card:nth-child(2){background:linear-gradient(135deg,#009688,#00bcd4)}
+.card:nth-child(2){background:linear-gradient(135deg,#00897b,#00acc1)}
 .card:nth-child(3){background:linear-gradient(135deg,#6a1b9a,#e91e63)}
 .card:nth-child(4){background:linear-gradient(135deg,#1565c0,#00acc1)}
 .card:nth-child(5){background:linear-gradient(135deg,#2e7d32,#8bc34a)}
 .card:nth-child(6){background:linear-gradient(135deg,#c62828,#ff9800)}
 .card:nth-child(7){background:linear-gradient(135deg,#283593,#7b1fa2)}
-.card strong{font-size:24px}
+.card strong{font-size:25px}
+.card b{font-size:20px;background:#ffffff2b;padding:3px 12px;border-radius:999px}
 .muted{color:#53647a}
+#director{border-left:8px solid #ffb300}
 form{display:grid;gap:14px;border-top:8px solid #ff9800}
 label{display:grid;gap:5px;font-weight:600}
-input,select,textarea{width:100%;padding:12px;border:2px solid #ffcc80;border-radius:10px;font:inherit;background:#fffdf7;color:#142846}
+input,select,textarea{width:100%;padding:13px;border:2px solid #e3d7ff;border-radius:12px;font:inherit;background:#fcfbff;color:#142846}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#ffb300;box-shadow:0 0 0 4px #ffb30033}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-#summary{background:#fff3e0;padding:14px;border-radius:10px;font-weight:700}
+#summary{background:linear-gradient(90deg,#fff3e0,#ffe0b2);padding:15px;border-radius:12px;font-weight:800;color:#6a1b9a}
 #receipt{display:none}
-@media print{body{background:white}header,footer,main{display:none!important}#receipt{display:block!important;padding:20px}}
-</style>
-</head>
-<body>
-<header>
-<div class="brand">
-<img class="logo" src="logo.png" alt="Prime+ Coaching logo" onerror="this.outerHTML='<div class=logofallback>P+</div>'">
-<div><strong style="font-size:22px">Prime+ Coaching</strong><br>New Area, Rafiganj</div>
-</div>
-<nav><a href="#batches">Batches</a><a href="#director">Director</a><a href="#admission">Admission</a></nav>
-</header>
-<main>
-<div class="hero">
-<div style="color:#ffe082;font-weight:900">PRIME+ COACHING</div>
-<h1>Build strong concepts. Aim higher.</h1>
-<p>Practise every week with focused teaching and doubt support.</p>
-<a class="btn" href="#admission">Apply for Admission</a>
-<a class="btn" href="https://wa.me/918521045097">WhatsApp</a>
-</div>
-<section id="batches"><h2>Explore Batches</h2><div class="cards" id="batchCards"></div></section>
-<section id="director" class="panel">
-<h2>Meet the Director</h2><strong>Tunu IITian Sir</strong>
-<p>IIT Dhanbad alumnus with 5+ years of teaching experience, focused on conceptual learning and student guidance.</p>
-<h3>Why Prime+?</h3><p>Weekly tests · Interview preparation · Doubt support · Smart TV learning · Free library · RO water</p>
-</section>
-<section id="admission">
-<form id="apply">
-<div class="brand">
-<img class="logo" src="logo.png" alt="Coaching logo" onerror="this.outerHTML='<div class=logofallback>P+</div>'">
-<div><h2 style="margin:0">Student Admission Form</h2><span class="muted">Prime+ Coaching</span></div>
-</div>
-<h3>01 · Student Details</h3>
-<div class="fields">
-<label>Full name<input name="Student" required></label>
-<label>Date of birth<input name="DOB" type="date" required></label>
-<label>School name<input name="School" required></label>
-<label>Class<select name="Class" id="classSelect" required></select></label>
-<label>Batch<select name="Batch" id="batchSelect" required></select></label>
-</div>
-<div id="summary"></div>
-<h3>02 · Parent / Guardian Details</h3>
-<div class="fields">
-<label>Parent name<input name="Parent" required></label>
-<label>Mobile number<input name="Mobile" type="tel" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a 10-digit Indian mobile number" required></label>
-</div>
-<label>Residential address<textarea name="Address" required></textarea></label>
-<button type="submit">Create Admission Form</button>
-</form>
-<div id="confirmation" class="panel" hidden><h3>Admission form ready</h3><p id="admissionId"></p><button id="print" type="button">Print / Save as PDF</button></div>
-</section>
-<footer><strong>Prime+ Coaching</strong><br>New Area, Rafiganj, Bihar<br><a style="color:white" href="tel:+918521045097">Call +91 85210 45097</a></footer>
-</main>
-<div id="receipt"></div>
-<script>
-const batches=[
-{name:"Champion",classes:[3,4,5],fee:250,time:"3 PM",building:"First"},
-{name:"Genius",classes:[6,7,8],fee:300,time:"3 PM",building:"First"},
-{name:"Dragon",classes:[9],fee:500,time:"4 PM",building:"First"},
-{name:"Warrior",classes:[10],fee:500,time:"5 PM",building:"First"},
-{name:"Pirates",classes:[11],fee:1500,building:"Second"},
-{name:"Ninja",classes:[12],fee:1500,building:"Second"},
-{name:"Titans",classes:[12],fee:1500,plus:true}];
-const classSelect=document.getElementById("classSelect"),batchSelect=document.getElementById("batchSelect"),summary=document.getElementById("summary"),form=document.getElementById("apply"),cards=document.getElementById("batchCards");
-const rupees=n=>"₹"+n.toLocaleString("en-IN");
-for(let c=3;c<=12;c++)classSelect.add(new Option("Class "+c,c));
-batches.forEach(b=>{const card=document.createElement("div");card.className="card";card.innerHTML=`<strong>${b.name}</strong><p>Class ${b.classes.join(", ")}${b.plus?" Plus":""}</p><b>${rupees(b.fee)}</b>${b.building?`<p>${b.building} Building</p>`:""}${b.time?`<p>${b.time}</p>`:""}`;cards.append(card)});
-function showSummary(){const b=batches.find(x=>x.name===batchSelect.value);summary.textContent=b?`Fee: ${rupees(b.fee)}`+(b.building?` · ${b.building} Building`:"")+(b.time?` · ${b.time}`:""):"Select a batch"}
-function updateBatches(){batchSelect.replaceChildren();batches.filter(b=>b.classes.includes(Number(classSelect.value))).forEach(b=>batchSelect.add(new Option(b.name+(b.plus?" (12 Plus)":""),b.name)));showSummary()}
-classSelect.addEventListener("change",updateBatches);batchSelect.addEventListener("change",showSummary);updateBatches();
-form.addEventListener("submit",e=>{e.preventDefault();const data=Object.fromEntries(new FormData(form));const b=batches.find(x=>x.name===data.Batch);if(!b)return;const id="PP-"+crypto.randomUUID().slice(0,8).toUpperCase();const receipt=document.getElementById("receipt");receipt.replaceChildren();const title=document.createElement("h1");title.textContent="Prime+ Coaching";receipt.append(title);const sub=document.createElement("p");sub.textContent="New Area, Rafiganj | +91 85210 45097";receipt.append(sub);const heading=document.createElement("h2");heading.textContent="Student Admission Form";receipt.append(heading);const details={"Form ID":id,...data,"Batch fee":rupees(b.fee),"Director":"Tunu IITian Sir"};if(b.time)details.Timing=b.time;Object.entries(details).forEach(([key,value])=>{const p=document.createElement("p");p.textContent=key+": "+value;receipt.append(p)});const sign=document.createElement("p");sign.style.marginTop="60px";sign.textContent="Parent Signature: __________    Director Signature: __________";receipt.append(sign);document.getElementById("admissionId").textContent="Form ID: "+id;document.getElementById("confirmation").hidden=false;document.getElementById("confirmation").scrollIntoView({behavior:"smooth"})});
-document.getElementById("print").onclick=()=>window.print();
-</script>
-</body>
-</html>
+.address{background:white;border:3px solid #ffb300;border-radius:26px;overflow:hidden;box-shadow:0 20px 46px #ff98002e}
+.mapbox{width:100%;height:330px;border:0;display:block}
+.addr-body{padding:30px 22px;text-align:center}
+.pin{width:72px;height:72px;margin:-66px auto 0;position:relative;background:linear-gradient(135deg,#ffb300,#ff5722);border:5px solid #fff;border-radius:50%;display:flex;align-items:center
