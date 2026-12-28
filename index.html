@@ -7,43 +7,61 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 html{scroll-behavior:smooth}
-body{background:#120826;color:#fff}
-nav{position:sticky;top:0;background:rgba(18,8,38,.95);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #f5c542;z-index:10}
-.logo{font-size:24px;font-weight:900;color:#f5c542}
-.logo span{color:#fff}
-nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:14px;font-weight:bold}
-.hero{padding:70px 20px;text-align:center;background:radial-gradient(circle at top,#7b2ff7,#2a0a5e 55%,#120826)}
-.badge{display:inline-block;border:1px solid #f5c542;color:#f5c542;padding:7px 16px;border-radius:20px;font-size:13px;font-weight:bold}
-.hero h1{font-size:42px;line-height:1.15;margin:20px 0}
-.hero h1 span{color:#f5c542}
-.hero p{font-size:17px;color:#e8ddff;max-width:620px;margin:auto;line-height:1.6}
-.btn{display:inline-block;margin:24px 6px 0;background:linear-gradient(135deg,#f5c542,#ff9d2e);color:#2a0a5e;padding:15px 30px;border-radius:30px;font-weight:900;text-decoration:none;box-shadow:0 8px 24px #f5c54255}
-.btn2{background:transparent;color:#fff;border:2px solid #f5c542;box-shadow:none}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:24px 18px;max-width:900px;margin:auto}
-.stat{background:#ffffff14;border:1px solid #f5c54244;border-radius:16px;padding:18px 8px;text-align:center}
-.stat b{font-size:24px;color:#f5c542;display:block}
-.stat small{font-size:12px;color:#ddd}
-section{padding:46px 20px;max-width:1000px;margin:auto}
-h2{text-align:center;font-size:30px;margin-bottom:8px}
-.sub{text-align:center;color:#cfc2f5;margin-bottom:28px}
+body{background:#f7f5ff;color:#1c1c2e;padding-bottom:64px}
+.topbar{background:#2a0a5e;color:#fff;text-align:center;padding:9px;font-size:13px;font-weight:bold}
+.topbar span{color:#f5c542}
+nav{position:sticky;top:0;background:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 4px 20px #3b14701a;z-index:20}
+.logo{font-size:25px;font-weight:900;color:#3b1470}.logo span{color:#f0a500}
+nav a{color:#3b1470;text-decoration:none;margin-left:16px;font-size:14px;font-weight:bold}
+.hero{margin:18px;border-radius:28px;padding:64px 22px;text-align:center;color:#fff;background:linear-gradient(140deg,#2a0a5e,#7b2ff7 60%,#b06ab3);box-shadow:0 20px 45px #7b2ff755}
+.badge{display:inline-block;background:#f5c542;color:#2a0a5e;padding:7px 18px;border-radius:20px;font-size:13px;font-weight:900}
+.hero h1{font-size:42px;line-height:1.15;margin:20px 0}.hero h1 span{color:#f5c542}
+.hero p{font-size:17px;max-width:620px;margin:auto;line-height:1.65;color:#f1eaff}
+.btn{display:inline-block;margin:24px 6px 0;background:#f5c542;color:#2a0a5e;padding:15px 30px;border-radius:30px;font-weight:900;text-decoration:none}
+.btn2{background:#fff;color:#3b1470}
+section{padding:42px 20px;max-width:1000px;margin:auto}
+h2{text-align:center;font-size:30px;color:#2a0a5e;margin-bottom:8px}
+.sub{text-align:center;color:#777;margin-bottom:28px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.card{background:linear-gradient(160deg,#2c1160,#1a0b3d);border:1px solid #f5c54255;border-radius:20px;padding:24px;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:#f5c542}
+.card{background:#fff;border-radius:20px;padding:24px;box-shadow:0 10px 30px #3b147014;border-top:5px solid #f5c542;transition:.3s}
+.card:hover{transform:translateY(-6px)}
 .icon{font-size:34px;margin-bottom:12px}
-.card h3{color:#f5c542;margin-bottom:8px}
-.card p{color:#e6defc;line-height:1.55;font-size:15px}
-.director{background:linear-gradient(135deg,#3b1470,#160b2e);border:2px solid #f5c542;border-radius:24px;padding:32px;text-align:center}
-.director h3{font-size:28px;color:#f5c542}
-.director p{margin-top:10px;line-height:1.65;color:#eee}
-.address{background:#fff;color:#222;border-radius:24px;padding:32px;text-align:center;border-top:10px solid #f5c542}
-.address h2{color:#3b1470}
-.address p{font-size:21px;font-weight:bold;line-height:1.65}
-.map{display:inline-block;margin-top:18px;background:#3b1470;color:#fff;padding:14px 28px;border-radius:28px;text-decoration:none;font-weight:bold}
-footer{background:#0a0518;text-align:center;padding:26px 16px;color:#bfb3e6;font-size:14px;line-height:1.7}
-@media(max-width:600px){.hero h1{font-size:32px}.stats{grid-template-columns:repeat(2,1fr)}nav a{display:none}}
+.card h3{color:#3b1470;margin-bottom:8px}
+.card p{color:#555;line-height:1.55;font-size:15px}
+.director{background:linear-gradient(135deg,#2a0a5e,#4a1a9e);color:#fff;border-radius:26px;padding:36px 26px;text-align:center;box-shadow:0 18px 40px #3b147044}
+.director h3{font-size:29px;color:#f5c542}
+.director p{margin-top:12px;line-height:1.7;color:#eee}
+
+/* ADDRESS + MAP */
+.address{background:#fff;border:3px solid #f5c542;border-radius:26px;overflow:hidden;box-shadow:0 18px 45px #f5c54233}
+.mapbox{width:100%;height:320px;border:0;display:block}
+.addr-body{padding:30px 24px;text-align:center}
+.pin{width:70px;height:70px;margin:-65px auto 0;position:relative;background:#f5c542;border:5px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px;box-shadow:0 12px 28px #0003}
+.address h2{margin-top:14px}
+.address .big{font-size:26px;font-weight:900;line-height:1.5;color:#2a0a5e;margin-top:10px}
+.address .small{color:#666;margin-top:8px;line-height:1.6}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0;text-align:center}
+.info div{background:#faf3ff;border-radius:16px;padding:16px}
+.info b{color:#3b1470;display:block;margin-bottom:5px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.act{padding:16px 10px;border-radius:16px;text-decoration:none;font-weight:900;font-size:15px;border:0;cursor:pointer}
+.purple{background:linear-gradient(135deg,#3b1470,#7b2ff7);color:#fff}
+.green{background:#25d366;color:#fff}
+.gold{background:#f5c542;color:#2a0a5e}
+.white{background:#fff;color:#3b1470;border:2px solid #3b1470}
+#copied{display:none;margin-top:14px;color:#159947;font-weight:bold}
+
+footer{background:#160b2e;color:#cfc2f5;text-align:center;padding:26px 16px;font-size:14px;line-height:1.7}
+.bottombar{position:fixed;left:0;right:0;bottom:0;background:#fff;display:grid;grid-template-columns:1fr 1fr 1fr;box-shadow:0 -6px 24px #0002;z-index:30}
+.bottombar a{text-align:center;padding:13px 4px;text-decoration:none;font-weight:900;font-size:14px;color:#3b1470}
+.bottombar a:nth-child(2){background:#3b1470;color:#fff}
+.bottombar a:nth-child(3){background:#25d366;color:#fff}
+@media(max-width:600px){.hero h1{font-size:32px}nav a{display:none}.address .big{font-size:22px}}
 </style>
 </head>
 <body>
+
+<div class="topbar">🎓 Admission Open <span>| Class 6 to 12 |</span> New Area, Rafiganj</div>
 
 <nav>
 <div class="logo">PRIME<span>+</span></div>
@@ -58,21 +76,14 @@ footer{background:#0a0518;text-align:center;padding:26px 16px;color:#bfb3e6;font
 <a class="btn btn2" href="#course">Course Dekho</a>
 </div>
 
-<div class="stats">
-<div class="stat"><b>30</b><small>Ek Batch Me Bacche</small></div>
-<div class="stat"><b>Weekly</b><small>Test Aur Result</small></div>
-<div class="stat"><b>Roz</b><small>Doubt Class</small></div>
-<div class="stat"><b>IITian</b><small>Director Sir</small></div>
-</div>
-
 <section id="course">
 <h2>Hamare Course</h2>
 <p class="sub">Har class ke liye alag batch, alag dhyaan</p>
 <div class="grid">
-<div class="card"><div class="icon">📚</div><h3>Class 6 to 8</h3><p>Maths, Science, English ki neev mazboot. Concept aur handwriting dono par kaam.</p></div>
-<div class="card"><div class="icon">🎯</div><h3>Class 9 to 10</h3><p>Board ki taiyaari, weekly test, purane paper aur answer likhne ki practice.</p></div>
-<div class="card"><div class="icon">🚀</div><h3>Class 11 to 12</h3><p>Science aur Maths me gehrai, JEE aur NEET ki neev yahi se.</p></div>
-<div class="card"><div class="icon">💻</div><h3>Computer Aur Coding</h3><p>Bacche sirf padhenge nahi, computer par bana kar bhi seekhenge.</p></div>
+<div class="card"><div class="icon">📚</div><h3>Class 6 to 8</h3><p>Maths, Science, English ki neev mazboot.</p></div>
+<div class="card"><div class="icon">🎯</div><h3>Class 9 to 10</h3><p>Board ki taiyaari, weekly test aur purane paper.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>Class 11 to 12</h3><p>Science, Maths, JEE aur NEET ki neev.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Computer Aur Coding</h3><p>Padhne ke saath bana kar seekhna.</p></div>
 </div>
 </section>
 
@@ -80,10 +91,10 @@ footer{background:#0a0518;text-align:center;padding:26px 16px;color:#bfb3e6;font
 <h2>Prime+ Hi Kyu</h2>
 <p class="sub">Jo aam coaching me nahi milta</p>
 <div class="grid">
-<div class="card"><div class="icon">🧠</div><h3>Concept Clear</h3><p>Har topic example aur practice ke saath, ratta bilkul nahi.</p></div>
-<div class="card"><div class="icon">📊</div><h3>Parent Ko Report</h3><p>Har hafte test ka result aur bacche ki progress ghar tak.</p></div>
-<div class="card"><div class="icon">🏆</div><h3>Reward System</h3><p>Sabse zyada sudhaar wale bacche ko bhi inaam, sirf topper ko nahi.</p></div>
-<div class="card"><div class="icon">👨‍🏫</div><h3>Personal Dhyaan</h3><p>Chhota batch, isliye har bacche par sir ki nazar.</p></div>
+<div class="card"><div class="icon">🧠</div><h3>Concept Clear</h3><p>Example aur practice ke saath, ratta nahi.</p></div>
+<div class="card"><div class="icon">📊</div><h3>Parent Ko Report</h3><p>Har hafte test ka result ghar tak.</p></div>
+<div class="card"><div class="icon">🏆</div><h3>Reward System</h3><p>Sudhaar wale bacche ko bhi inaam.</p></div>
+<div class="card"><div class="icon">👨‍🏫</div><h3>Personal Dhyaan</h3><p>Chhota batch, har bacche par nazar.</p></div>
 </div>
 </section>
 
@@ -97,17 +108,45 @@ footer{background:#0a0518;text-align:center;padding:26px 16px;color:#bfb3e6;font
 
 <section id="address">
 <div class="address">
-<h2>📍 Hamara Address</h2>
-<p>Prime+ Coaching<br>New Area, Rafiganj<br>Bihar</p>
-<a class="map" href="https://www.google.com/maps/search/?api=1&query=New+Area+Rafiganj+Bihar">Google Map Par Rasta Dekho</a>
+<iframe class="mapbox" loading="lazy"
+src="https://www.google.com/maps?q=New+Area,+Rafiganj,+Bihar&output=embed">
+</iframe>
+<div class="addr-body">
+<div class="pin">📍</div>
+<h2>Hamara Address</h2>
+<p class="big" id="addrText">Prime+ Coaching, New Area, Rafiganj, Bihar</p>
+<p class="small">Upar map me jagah dekho. Rasta chahiye to neeche wala button dabao, Google Map tumhe seedha yaha le aayega.</p>
+<div class="info">
+<div><b>🕐 Samay</b>Subah 7 se Shaam 8</div>
+<div><b>📅 Din</b>Somvaar se Shanivaar</div>
+<div><b>🎓 Admission</b>Class 6 to 12</div>
+<div><b>👨‍🏫 Director</b>Tunu IITian Sir</div>
+</div>
+<div class="actions">
+<a class="act purple" href="https://www.google.com/maps/dir/?api=1&destination=New+Area+Rafiganj+Bihar">🧭 Rasta Batao</a>
+<a class="act green" href="https://wa.me/?text=Prime%2B%20Coaching%2C%20New%20Area%2C%20Rafiganj%2C%20Bihar">💬 WhatsApp Par Bhejo</a>
+<button class="act gold" onclick="copyAddr()">📋 Address Copy Karo</button>
+<a class="act white" href="https://www.google.com/maps/search/?api=1&query=New+Area+Rafiganj+Bihar">🗺️ Bada Map Kholo</a>
+</div>
+<p id="copied">✅ Address copy ho gaya</p>
+</div>
 </div>
 </section>
 
-<footer>
-<b style="color:#f5c542">PRIME+ COACHING</b><br>
-New Area, Rafiganj, Bihar<br>
-Director: Tunu IITian Sir, IIT Dhanbad Alumnus
-</footer>
+<footer><b style="color:#f5c542">PRIME+ COACHING</b><br>New Area, Rafiganj, Bihar<br>Director: Tunu IITian Sir, IIT Dhanbad Alumnus</footer>
+
+<div class="bottombar">
+<a href="#course">📚 Course</a>
+<a href="#address">📍 Address</a>
+<a href="https://wa.me/?text=Mujhe%20Prime%2B%20Coaching%20me%20admission%20ki%20jankari%20chahiye">💬 WhatsApp</a>
+</div>
+
+<script>
+function copyAddr(){
+navigator.clipboard.writeText("Prime+ Coaching, New Area, Rafiganj, Bihar");
+document.getElementById("copied").style.display="block";
+}
+</script>
 
 </body>
 </html>
